@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NeoBank is a digital bank built for freelancers, with instant account setup, smart tariff tools, and borderless payments." />
+  <title>NeoBank | Digital banking for freelancers</title>
+  <link rel="stylesheet" href="style/main.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell topbar__inner">
+      <a class="brand" href="#home" aria-label="NeoBank home">
+        <span class="brand__mark">N</span>
+        <span>NeoBank</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav__links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#tariffs">Tariffs</a></li>
+          <li><a href="#converter">Converter</a></li>
+        </ul>
+        <a class="btn btn--ghost" href="#signin">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="page-shell hero__grid">
+        <div>
+          <div class="eyebrow">Digital banking for freelancers</div>
+          <h1>Money that moves at the speed of your work.</h1>
+          <p>
+            NeoBank gives freelancers a simple way to get paid, track cash flow, and handle multi-currency business without the usual banking friction.
+          </p>
+          <div class="hero__actions" id="signin">
+            <a class="btn btn--primary" href="#signin">Open Account</a>
+            <a class="btn btn--ghost" href="#features">Explore Features</a>
+          </div>
+
+          <div class="hero__stats" aria-label="NeoBank highlights">
+            <div class="stat">
+              <strong>2 min</strong>
+              <span>Average account opening</span>
+            </div>
+            <div class="stat">
+              <strong>0</strong>
+              <span>Hidden monthly fees</span>
+            </div>
+            <div class="stat">
+              <strong>24/7</strong>
+              <span>Support for global clients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="orbit">FX</div>
+          <div class="glass-card">
+            <div class="balance-card">
+              <div class="balance-card__top">
+                <span class="balance-card__label">Freelance wallet</span>
+                <span class="mini-label">Live</span>
+              </div>
+              <h2>$12,480.50</h2>
+              <p>Available balance across USD, EUR and GBP</p>
+
+              <div class="chip-row">
+                <span class="chip">Instant payouts</span>
+                <span class="chip">Borderless card</span>
+                <span class="chip">Smart savings</span>
+              </div>
+
+              <div class="transaction">
+                <div class="balance-card__bottom">
+                  <span>Invoice from Studio North</span>
+                  <span class="transaction__amount">+ $2,400</span>
+                </div>
+                <div class="transaction__desc">Settled in under 60 seconds</div>
+              </div>
+              <div class="transaction">
+                <div class="balance-card__bottom">
+                  <span>Subscription stack</span>
+                  <span class="transaction__amount">- $84</span>
+                </div>
+                <div class="transaction__desc">Grouped automatically for tax prep</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="page-shell">
+        <div class="section__header">
+          <span class="section-kicker">Why NeoBank</span>
+          <h2>Built for independent work, not corporate banking.</h2>
+          <p>Everything is designed to help freelancers stay organized, get paid faster, and manage money across borders with less admin.</p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card">
+            <div class="feature-card__icon">01</div>
+            <h3>Fast onboarding</h3>
+            <p>Open your account in minutes with a streamlined verification flow made for busy professionals.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">02</div>
+            <h3>Multi-currency ready</h3>
+            <p>Keep balances in the currencies you actually use and reduce friction when working with international clients.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">03</div>
+            <h3>Built-in financial clarity</h3>
+            <p>Track income, spending, and savings in one place so tax season feels less like a second job.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="converter">
+      <div class="page-shell">
+        <div class="section__header">
+          <span class="section-kicker">Converter</span>
+          <h2>Currency converter and tariff calculator preview.</h2>
+          <p>This section is intentionally static for now. The form structure is ready for future JavaScript-powered calculations.</p>
+        </div>
+
+        <div class="calculator__layout">
+          <div class="calculator" id="tariffs">
+            <h3 class="calculator__title">Estimate your transfer or subscription costs</h3>
+            <p class="calculator__lead">Choose the currencies and amount you want to review.</p>
+
+            <form class="calculator__form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="amount">Amount</label>
+                  <input id="amount" type="number" placeholder="1000" />
+                </div>
+                <div class="field">
+                  <label for="frequency">Transfer type</label>
+                  <select id="frequency">
+                    <option>One-time payment</option>
+                    <option>Monthly subscription</option>
+                    <option>Client payout</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="from-currency">From</label>
+                  <select id="from-currency">
+                    <option>USD</option>
+                    <option>EUR</option>
+                    <option>GBP</option>
+                    <option>PLN</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="to-currency">To</label>
+                  <select id="to-currency">
+                    <option>EUR</option>
+                    <option>USD</option>
+                    <option>GBP</option>
+                    <option>PLN</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="note">Notes</label>
+                <textarea id="note" rows="4" placeholder="Add a short description of the payment or tariff goal."></textarea>
+              </div>
+
+              <button class="btn btn--primary" type="button">Calculate Preview</button>
+            </form>
+          </div>
+
+          <aside class="calculator__note" aria-label="Calculator summary">
+            <span class="mini-label mini-label--accent">Static preview</span>
+            <h3 class="calculator__title">Clear pricing with no surprises.</h3>
+            <p>Use this area to show live exchange rates, fees, and projected delivery time once the calculator is connected.</p>
+
+            <div class="calculator__summary">
+              <div class="summary-row"><span>Estimated fee</span><strong>$0.00</strong></div>
+              <div class="summary-row"><span>Exchange rate</span><strong>1.0000</strong></div>
+              <div class="summary-row"><span>Arrival</span><strong>Instant</strong></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="page-shell">
+        <div class="section__header">
+          <span class="section-kicker">Testimonials</span>
+          <h2>Freelancers trust NeoBank to keep their cash flow simple.</h2>
+          <p>Short reviews from users who want a banking experience that feels fast, transparent, and made for modern independent work.</p>
+        </div>
+
+        <div class="testimonials__grid">
+          <article class="testimonial">
+            <div class="quote-mark">“</div>
+            <p>NeoBank removed the usual friction. I can separate client money, save for taxes, and pay vendors without juggling three tools.</p>
+            <div class="testimonial__top">
+              <div class="avatar">AM</div>
+              <div class="testimonial__meta">
+                <strong>Ana M.</strong>
+                <span>Product designer</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <div class="quote-mark">“</div>
+            <p>The multi-currency setup is exactly what I needed. International payouts feel immediate, and the interface is refreshingly clear.</p>
+            <div class="testimonial__top">
+              <div class="avatar">JK</div>
+              <div class="testimonial__meta">
+                <strong>Jordan K.</strong>
+                <span>Copywriter</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <div class="quote-mark">“</div>
+            <p>I finally have a banking dashboard that understands irregular income. The balance view and controls feel lightweight but powerful.</p>
+            <div class="testimonial__top">
+              <div class="avatar">PS</div>
+              <div class="testimonial__meta">
+                <strong>Priya S.</strong>
+                <span>Full-stack developer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="page-shell footer__inner">
+      <div>
+        <div class="brand footer__brand">
+          <span class="brand__mark">N</span>
+          <span>NeoBank</span>
+        </div>
+        <div>Digital banking for freelancers and independent businesses.</div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#features">Features</a>
+        <a href="#tariffs">Tariffs</a>
+        <a href="#converter">Converter</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
